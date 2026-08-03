@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 220 18% 12%;
+  --surface: 0 0% 100%;
+  --border: 214 18% 86%;
+  --muted: 210 18% 94%;
+  --muted-foreground: 215 12% 42%;
+  --primary: 184 78% 34%;
+  --primary-foreground: 0 0% 100%;
+  --success: 145 58% 34%;
+  --warning: 36 86% 44%;
+  --danger: 0 68% 48%;
+}
+
+.dark {
+  --background: 218 20% 10%;
+  --foreground: 210 16% 94%;
+  --surface: 218 18% 14%;
+  --border: 216 16% 24%;
+  --muted: 218 15% 19%;
+  --muted-foreground: 214 12% 68%;
+  --primary: 184 70% 42%;
+  --primary-foreground: 210 16% 96%;
+  --success: 145 50% 44%;
+  --warning: 38 84% 54%;
+  --danger: 0 68% 58%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}

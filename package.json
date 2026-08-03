@@ -1,0 +1,26 @@
+{
+  "name": "frameflow",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "services/render-worker"
+  ],
+  "scripts": {
+    "dev": "npm --workspace @frameflow/web run dev",
+    "build": "npm --workspace @frameflow/web run build",
+    "start": "npm --workspace @frameflow/web run start",
+    "typecheck": "npm --workspace @frameflow/web run typecheck",
+    "lint": "npm --workspace @frameflow/web run lint",
+    "test": "npm --workspace @frameflow/web run test",
+    "test:watch": "npm --workspace @frameflow/web run test:watch",
+    "test:e2e": "npm --workspace @frameflow/web run test:e2e",
+    "worker:typecheck": "npm --prefix services/render-worker run typecheck",
+    "worker:lint": "npm --prefix services/render-worker run lint",
+    "worker:test": "npm --prefix services/render-worker run test",
+    "test:integration": "npm --prefix services/render-worker run test:integration",
+    "render:example": "npm --prefix services/render-worker run render:example"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}

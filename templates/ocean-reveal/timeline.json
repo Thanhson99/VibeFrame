@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0",
+  "durationMs": 10000,
+  "tracks": [
+    {
+      "type": "video",
+      "source": "assets/background.mp4",
+      "startMs": 0,
+      "durationMs": 10000
+    },
+    {
+      "type": "image",
+      "slot": "main-image",
+      "startMs": 2000,
+      "durationMs": 8000,
+      "effects": [
+        {
+          "type": "fade-in",
+          "durationMs": 800
+        },
+        {
+          "type": "zoom",
+          "from": 1,
+          "to": 1.08
+        },
+        {
+          "type": "fade-out",
+          "durationMs": 800
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "slot": "title",
+      "startMs": 3000,
+      "durationMs": 7000,
+      "effects": [
+        {
+          "type": "fade-in",
+          "durationMs": 800
+        }
+      ]
+    },
+    {
+      "type": "audio",
+      "slot": "audio",
+      "startMs": 0,
+      "durationMs": 10000,
+      "effects": [
+        {
+          "type": "audio-fade-out",
+          "durationMs": 1000
+        }
+      ]
+    }
+  ]
+}
