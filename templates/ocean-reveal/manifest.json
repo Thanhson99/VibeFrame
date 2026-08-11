@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "templateId": "ocean-reveal",
+  "name": "Ocean Reveal",
+  "description": "A vertical reveal template with ocean motion, a user image, optional title, and optional audio.",
+  "version": "1.0.0",
+  "renderEngine": "ffmpeg",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationMs": 10000,
+    "format": "mp4"
+  },
+  "testOutput": {
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "durationMs": 10000,
+    "format": "mp4"
+  },
+  "slots": [
+    {
+      "key": "main-image",
+      "type": "image",
+      "required": true,
+      "constraints": {
+        "formats": ["jpeg", "png", "webp"],
+        "maxSizeMb": 25
+      }
+    },
+    {
+      "key": "title",
+      "type": "text",
+      "required": false,
+      "constraints": {
+        "maxLength": 120
+      }
+    },
+    {
+      "key": "audio",
+      "type": "audio",
+      "required": false,
+      "constraints": {
+        "formats": ["mp3", "wav", "m4a", "aac"],
+        "maxSizeMb": 100
+      }
+    }
+  ],
+  "assets": {
+    "backgroundVideo": "assets/background.mp4"
+  }
+}

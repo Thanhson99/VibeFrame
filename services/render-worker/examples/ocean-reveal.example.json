@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "renderJobId": "ocean-reveal-example",
+  "template": {
+    "id": "ocean-reveal",
+    "version": "1.0.0"
+  },
+  "output": {
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "durationMs": 10000,
+    "format": "mp4"
+  },
+  "assets": {
+    "backgroundVideoPath": "templates/ocean-reveal/assets/background.mp4"
+  },
+  "slots": {
+    "mainImage": {
+      "type": "image",
+      "path": "templates/ocean-reveal/fixtures/main-image.png",
+      "settings": {
+        "fit": "cover",
+        "position": "center",
+        "zoomFrom": 1,
+        "zoomTo": 1.08,
+        "fadeInMs": 800,
+        "fadeOutMs": 800
+      }
+    },
+    "title": {
+      "type": "text",
+      "value": "Ocean Reveal",
+      "path": "templates/ocean-reveal/fixtures/title.png"
+    },
+    "audio": {
+      "type": "audio",
+      "path": "templates/ocean-reveal/fixtures/audio.wav",
+      "settings": {
+        "startMs": 0,
+        "volume": 0.8,
+        "fadeInMs": 300,
+        "fadeOutMs": 1000,
+        "normalize": false
+      }
+    }
+  }
+}
